@@ -1,9 +1,14 @@
-# go-syllabus
+<p align="center"><img src="docs/assets/banner.png" alt="go-syllabus: A serverless API for university syllabus data, built with Go and AWS" width="880"></p>
+
+<p align="center"><strong>A serverless API for university syllabus data, built with Go and AWS</strong></p>
+
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/go-syllabus" alt="License"></a> <a href="https://github.com/conao3/go-syllabus/stargazers"><img src="https://img.shields.io/github/stars/conao3/go-syllabus?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#getting-started">Getting Started</a> | <a href="#api-endpoints">API Endpoints</a> | <a href="#development">Development</a> | <a href="#license">License</a></p>
+
+<h1>go-syllabus</h1>
 
 A serverless university syllabus API built with Go and AWS SAM.
-
-[![License](https://img.shields.io/github/license/conao3/go-syllabus.svg?style=flat-square)](https://github.com/conao3/go-syllabus/blob/master/LICENSE)
-[![Release](https://img.shields.io/github/tag/conao3/go-syllabus.svg?style=flat-square)](https://github.com/conao3/go-syllabus/releases)
 
 ## Overview
 
