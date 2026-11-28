@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="go-syllabus: A serverless API for university syllabus data, built with Go and AWS" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="go-syllabus: An early AWS SAM skeleton in Go for a university syllabus API" width="880"></p>
 
-<p align="center"><strong>A serverless API for university syllabus data, built with Go and AWS</strong></p>
+<p align="center"><strong>An early AWS SAM skeleton in Go for a university syllabus API</strong></p>
 
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/go-syllabus" alt="License"></a> <a href="https://github.com/conao3/go-syllabus/stargazers"><img src="https://img.shields.io/github/stars/conao3/go-syllabus?style=flat" alt="GitHub stars"></a></p>
 
